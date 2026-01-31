@@ -1,0 +1,15 @@
+# Ignore local dependencies and build artifacts
+node_modules
+build
+.dockerignore
+Dockerfile
+docker-compose*.yml
+
+# Ignore Git files
+.git
+.gitignore
+
+# Ignore development specific files
+npm-debug.log
+yarn-error.log
+.env
